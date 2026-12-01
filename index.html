@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Save the Date — Manu Agrawal &amp; Harshita Agrawal | #ManHarPal</title>
+  <meta name="theme-color" content="#08291f" />
+  <title>Save the Date — Manu &amp; Harshita | 25 Jan 2027</title>
   <meta name="description" content="Mrs. Ritu Agrawal &amp; Mr. Alok Prakash Agrawal request the pleasure of your company at the wedding of Manu Agrawal &amp; Harshita Agrawal on Monday, 25 January 2027 at SRS Memories, Firozabad." />
 
   <!-- Open Graph / WhatsApp Link Preview Metadata -->
@@ -293,6 +294,22 @@
       transform: translateY(14px);
     }
 
+    /* Prominent Responsive Date on Wax Seal Cover */
+    .seal-date-hero {
+      font-size: clamp(1.75rem, 6.8vw, 2.5rem);
+      line-height: 1.1;
+      letter-spacing: 0.16em;
+    }
+
+    @keyframes subtlePulse {
+      0%, 100% { opacity: 0.68; transform: translateY(0); }
+      50% { opacity: 1; transform: translateY(-2px); }
+    }
+
+    .tap-prompt-pulse {
+      animation: subtlePulse 2.6s ease-in-out infinite;
+    }
+
     /* ==================== STAGE 2: ROYAL PALACE ARCH INVITATION CARD ==================== */
     .outer-emerald-frame {
       position: relative;
@@ -514,10 +531,25 @@
     </svg>
 
     <!-- Centerpiece: Bespoke Wax Seal Monogram #1 + Prompt -->
-    <div class="relative z-10 flex flex-col items-center px-6 text-center">
-      <p class="envelope-caption font-montserrat text-[10px] sm:text-xs uppercase tracking-[0.34em] text-[#fff0b8]/80 mb-5">
-        Save the Date • 25 Jan 2027
-      </p>
+    <div class="relative z-10 flex flex-col items-center px-6 text-center max-w-lg w-full">
+      <div class="envelope-caption mb-5 sm:mb-6 space-y-2 w-full">
+        <p class="font-cinzel text-[11px] sm:text-xs uppercase tracking-[0.38em] text-[#fff0b8]/85 font-medium">
+          Save the Date
+        </p>
+        <p class="font-script text-3xl sm:text-4xl gold-foil-dark leading-tight py-0.5">
+          Manu &amp; Harshita
+        </p>
+        <!-- Prominent Enlarged Date Framed by Antique Gold Hairlines & Diamond Accents -->
+        <div class="pt-1 flex items-center justify-center gap-2.5 sm:gap-3.5 w-full">
+          <span class="h-px flex-1 max-w-[42px] sm:max-w-[58px] bg-gradient-to-r from-transparent to-[#e2b857]/80"></span>
+          <span class="w-1.5 h-1.5 rotate-45 bg-[#e2b857] shrink-0"></span>
+          <p class="seal-date-hero font-cinzel font-bold gold-foil-dark drop-shadow-[0_3px_12px_rgba(0,0,0,0.65)] whitespace-nowrap">
+            25 JANUARY 2027
+          </p>
+          <span class="w-1.5 h-1.5 rotate-45 bg-[#e2b857] shrink-0"></span>
+          <span class="h-px flex-1 max-w-[42px] sm:max-w-[58px] bg-gradient-to-l from-transparent to-[#e2b857]/80"></span>
+        </div>
+      </div>
 
       <!-- INTERACTIVE WAX SEAL BUTTON (BESPOKE MONOGRAM #1) -->
       <button
@@ -788,11 +820,11 @@
 
       <!-- Elegant Spaced-Out Prompt Below Seal -->
       <div class="envelope-caption mt-6 space-y-2">
-        <p class="font-cinzel text-xs sm:text-sm uppercase tracking-[0.34em] gold-foil-dark font-semibold">
+        <p class="tap-prompt-pulse font-cinzel text-xs sm:text-sm uppercase tracking-[0.34em] gold-foil-dark font-semibold">
           Tap The Seal To Open
         </p>
         <p class="font-cormorant italic text-base sm:text-lg text-[#fbf6ec]/80">
-          Manu Agrawal &amp; Harshita Agrawal &bull; #ManHarPal
+          #ManHarPal
         </p>
       </div>
     </div>
@@ -1232,8 +1264,8 @@
             <p class="font-montserrat text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-[#7a5216] mb-1">
               Monday
             </p>
-            <p class="font-cinzel text-2xl sm:text-[30px] font-bold tracking-[0.2em] text-[#5e1020]">
-              25 JAN 2027
+            <p class="font-cinzel text-xl sm:text-[28px] font-bold tracking-[0.18em] text-[#5e1020]">
+              25 JANUARY 2027
             </p>
           </div>
 
@@ -1246,7 +1278,7 @@
               SRS MEMORIES, FIROZABAD
             </p>
             <p class="font-cormorant italic text-base text-[#5c4424]">
-              Uttar Pradesh, India
+              Agra Rd, near Madhusudhan Moters, Dholpura, Firozabad, UP
             </p>
           </div>
         </div>
@@ -1304,7 +1336,7 @@
       <!-- Save to Calendar Buttons -->
       <div class="mt-6 pt-5 border-t border-[#e2b857]/22 flex flex-col sm:flex-row items-center justify-center gap-3">
         <a
-          href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+of+Manu+Agrawal+%26+Harshita+Agrawal+(%23ManHarPal)&dates=20270125/20270126&details=Mrs.+Ritu+Agrawal+%26+Mr.+Alok+Prakash+Agrawal+request+the+pleasure+of+your+company+at+the+wedding+of+Manu+Agrawal+%26+Harshita+Agrawal.+Formal+Invitation+to+Follow.&location=SRS+Memories%2C+Firozabad%2C+Uttar+Pradesh"
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+of+Manu+Agrawal+%26+Harshita+Agrawal+(%23ManHarPal)&dates=20270125/20270126&details=Mrs.+Ritu+Agrawal+%26+Mr.+Alok+Prakash+Agrawal+request+the+pleasure+of+your+company+at+the+wedding+of+Manu+Agrawal+%26+Harshita+Agrawal.+Formal+Invitation+to+Follow.&location=SRS+Memories+Forever%2C+Agra+Rd%2C+Dholpura%2C+Firozabad%2C+Uttar+Pradesh+283203"
           target="_blank"
           rel="noopener noreferrer"
           class="btn-gold-primary w-full sm:w-auto px-5 py-3 rounded-xl font-montserrat text-xs uppercase tracking-[0.13em] inline-flex items-center justify-center gap-2"
@@ -1326,12 +1358,12 @@
           <svg class="w-4 h-4 text-[#e2b857] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
           </svg>
-          <span>Download .ICS Calendar File</span>
+          <span>Download .ics File</span>
         </button>
       </div>
     </section>
 
-    <!-- 2. VENUE & DIRECTIONS CARD -->
+    <!-- 2. VENUE & INTERACTIVE EMBEDDED MAP CARD -->
     <section aria-label="Venue and Directions" class="seq-slot seq-10 heritage-glass-card rounded-[26px] p-5 sm:p-7">
       <div class="text-center mb-5">
         <p class="font-montserrat text-[10px] sm:text-[11px] uppercase tracking-[0.3em] text-[#e2b857] mb-1">
@@ -1340,41 +1372,48 @@
         <h3 class="font-cinzel text-xl sm:text-2xl text-[#fbf6ec] tracking-[0.1em]">
           SRS Memories, Firozabad
         </h3>
-        <p class="font-cormorant italic text-base sm:text-lg text-[#f3e8d2]/85 mt-0.5">
-          SRS Memories, Firozabad, Uttar Pradesh
+        <p class="font-cormorant italic text-base sm:text-lg text-[#f3e8d2]/85 mt-1 max-w-md mx-auto leading-snug">
+          SRS Memories Forever, Agra Rd, near Madhusudhan Moters, Dholpura, Firozabad, Uttar Pradesh 283203
         </p>
       </div>
 
-      <!-- Venue Location Highlight Box -->
-      <div class="rounded-2xl border border-[#e2b857]/32 bg-[#051811]/75 p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div class="flex items-center gap-3.5 text-left">
-          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#e2b857]/25 to-[#8f6215]/20 border border-[#e2b857]/45 flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5 text-[#fff0b8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z" />
-              <circle cx="12" cy="11" r="2.5" />
-            </svg>
-          </div>
-          <div>
-            <p class="font-cinzel text-sm sm:text-base text-[#fff0b8] font-semibold tracking-wider">
-              SRS Memories
-            </p>
-            <p class="font-cormorant text-sm sm:text-base text-[#f3e8d2]/80">
-              Firozabad, Uttar Pradesh &bull; Turn-by-turn navigation ready
-            </p>
-          </div>
-        </div>
+      <!-- Live Interactive Embedded Google Map -->
+      <div class="rounded-2xl overflow-hidden border border-[#e2b857]/45 shadow-[0_12px_30px_rgba(0,0,0,0.45)] bg-[#051811]">
+        <iframe
+          title="SRS Memories, Firozabad Location Map"
+          src="https://maps.google.com/maps?q=SRS%20Memories%20Forever%2C%20Agra%20Rd%2C%20Dholpura%2C%20Firozabad%2C%20Uttar%20Pradesh%20283203&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          class="w-full h-[300px] sm:h-[350px] block border-0"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
 
+      <!-- Map Action Buttons -->
+      <div class="mt-5 flex flex-col sm:flex-row items-center justify-center gap-3">
         <a
-          href="https://www.google.com/maps/search/?api=1&query=SRS+Memories+Firozabad"
+          href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJlR3MFLRDdDkRoiGU3V1Zxho"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn-gold-primary w-full sm:w-auto px-5 py-3 rounded-xl font-montserrat text-xs uppercase tracking-[0.13em] inline-flex items-center justify-center gap-2 shrink-0"
+          class="btn-gold-primary w-full sm:w-auto px-5 py-3 rounded-xl font-montserrat text-xs uppercase tracking-[0.13em] inline-flex items-center justify-center gap-2"
         >
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
           </svg>
           <span>Open in Google Maps</span>
         </a>
+
+        <button
+          id="copyAddressBtn"
+          type="button"
+          class="btn-emerald-outline w-full sm:w-auto px-5 py-3 rounded-xl font-montserrat text-xs uppercase tracking-[0.13em] inline-flex items-center justify-center gap-2"
+        >
+          <svg class="w-4 h-4 text-[#e2b857] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="9" y="9" width="13" height="13" rx="2" />
+            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+          </svg>
+          <span>Copy Venue Address</span>
+        </button>
       </div>
     </section>
 
@@ -1417,8 +1456,8 @@
               name="attendanceSelect"
               class="royal-field w-full px-4 py-3 rounded-xl font-cormorant text-lg"
             >
-              <option value="Joyfully Accepts">Joyfully Accepts</option>
-              <option value="Regretfully Declines">Regretfully Declines</option>
+              <option value="Joyfully Attending">Joyfully Attending</option>
+              <option value="Unable to Attend">Unable to Attend</option>
             </select>
           </div>
 
@@ -1462,7 +1501,7 @@
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
             </svg>
-            <span>Send RSVP via WhatsApp</span>
+            <span>Send via WhatsApp</span>
           </button>
 
           <button
@@ -1474,7 +1513,7 @@
               <rect x="9" y="9" width="13" height="13" rx="2" />
               <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
             </svg>
-            <span>Copy RSVP Message</span>
+            <span>Copy RSVP</span>
           </button>
         </div>
       </form>
@@ -1529,7 +1568,7 @@
 
       <div class="space-y-1">
         <p class="font-cinzel text-sm tracking-[0.22em] gold-foil-dark font-semibold">
-          MANU AGRAWAL &amp; HARSHITA AGRAWAL &bull; #ManHarPal
+          #ManHarPal &bull; Manu &amp; Harshita &bull; 25 Jan 2027
         </p>
         <p class="font-cormorant italic text-sm sm:text-base text-[#f3e8d2]/70">
           With love and blessings from Mrs. Ritu Agrawal &amp; Mr. Alok Prakash Agrawal
@@ -1823,7 +1862,7 @@
       footerReplayBtn.addEventListener('click', replayEnvelopeExperience);
 
       /* ==================== 6. LIVE IST COUNTDOWN TO 25 JANUARY 2027 ==================== */
-      const weddingTargetIST = new Date('2027-01-25T19:00:00+05:30').getTime();
+      const weddingTargetIST = new Date('2027-01-25T00:00:00+05:30').getTime();
       const cdDays = document.getElementById('cdDays');
       const cdHours = document.getElementById('cdHours');
       const cdMinutes = document.getElementById('cdMinutes');
@@ -1869,7 +1908,7 @@
           'DTEND;VALUE=DATE:20270126',
           'SUMMARY:Wedding of Manu Agrawal & Harshita Agrawal (#ManHarPal)',
           'DESCRIPTION:Mrs. Ritu Agrawal & Mr. Alok Prakash Agrawal request the pleasure of your company at the wedding of Manu Agrawal & Harshita Agrawal. Formal Invitation to Follow.',
-          'LOCATION:SRS Memories, Firozabad, Uttar Pradesh',
+          'LOCATION:SRS Memories Forever, Agra Rd, Dholpura, Firozabad, Uttar Pradesh 283203',
           'STATUS:CONFIRMED',
           'END:VEVENT',
           'END:VCALENDAR'
@@ -1888,6 +1927,17 @@
         showToast('Calendar file (.ics) downloaded!');
       });
 
+      /* ==================== 7B. COPY VENUE ADDRESS BUTTON ==================== */
+      const copyAddressBtn = document.getElementById('copyAddressBtn');
+      if (copyAddressBtn) {
+        copyAddressBtn.addEventListener('click', function () {
+          copyTextSafely(
+            'SRS Memories Forever, Agra Rd, near Madhusudhan Moters, Dholpura, Firozabad, Uttar Pradesh 283203',
+            'Venue address copied to clipboard!'
+          );
+        });
+      }
+
       /* ==================== 8. QUICK RSVP (WHATSAPP + COPY) ==================== */
       const rsvpForm = document.getElementById('rsvpForm');
       const attendanceSelect = document.getElementById('attendanceSelect');
@@ -1897,9 +1947,41 @@
       const rsvpSavedSummary = document.getElementById('rsvpSavedSummary');
 
       function syncGuestCountVisibility() {
-        const declined = attendanceSelect.value === 'Regretfully Declines';
+        const declined = attendanceSelect.value === 'Unable to Attend';
         guestCountWrapper.style.opacity = declined ? '0.45' : '1';
         document.getElementById('guestCountSelect').disabled = declined;
+      }
+
+      attendanceSelect.addEventListener('change', syncGuestCountVisibility);
+
+      function buildRsvpPayload() {
+        const name = (document.getElementById('guestName').value || '').trim();
+        const attendance = attendanceSelect.value;
+        const guestCount = document.getElementById('guestCountSelect').value;
+        const wishes = (document.getElementById('guestWishes').value || '').trim();
+
+        let text = `*Save the Date RSVP — #ManHarPal*\n`;
+        text += `Guest: ${name || 'Guest'}\n`;
+        text += `Response: ${attendance}\n`;
+        if (attendance === 'Joyfully Attending') {
+          text += `Guests Attending: ${guestCount}\n`;
+        }
+        text += `Wedding: Manu Agrawal & Harshita Agrawal (25 Jan 2027 • SRS Memories, Firozabad)`;
+        if (wishes) {
+          text += `\nWishes: "${wishes}"`;
+        }
+
+        return { name, attendance, guestCount, wishes, text };
+      }
+
+      function persistAndShowConfirmation(data) {
+        try {
+          localStorage.setItem('manharpal_rsvp_v2', JSON.stringify(data));
+        } catch (err) {
+          // Ignore storage restrictions
+        }
+        rsvpSavedBanner.classList.remove('hidden');
+        rsvpSavedSummary.textContent = `${data.name} — ${data.attendance}${data.attendance === 'Joyfully Attending' ? ' (' + data.guestCount + ')' : ''}`;
       }
 
       attendanceSelect.addEventListener('change', syncGuestCountVisibility);
