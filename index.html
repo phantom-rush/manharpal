@@ -11,10 +11,10 @@
   <meta property="og:description" content="Mrs. Ritu Agrawal &amp; Mr. Alok Prakash Agrawal request the pleasure of your company at the wedding of Manu Agrawal &amp; Harshita Agrawal at SRS Memories, Firozabad. #ManHarPal" />
   <meta property="og:type" content="website" />
 
-  <!-- Google Fonts: Royal Serif, Calligraphy & Clean Small-Caps -->
+  <!-- Google Fonts: Royal Serif, Calligraphy, Devanagari & Clean Small-Caps -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -70,6 +70,7 @@
     .font-cormorant { font-family: 'Cormorant Garamond', serif; }
     .font-script { font-family: 'Great Vibes', cursive; }
     .font-montserrat { font-family: 'Montserrat', sans-serif; }
+    .font-devanagari { font-family: 'Noto Serif Devanagari', 'Cormorant Garamond', serif; }
 
     /* Rich Antique Metallic Gold Text (crisp contrast on sunlit champagne ivory) */
     .gold-heirloom-text {
@@ -90,6 +91,9 @@
 
     /* Royal Gold-and-Maroon Gradient Calligraphy for Couple's Names */
     .royal-couple-gradient {
+      display: inline-block;
+      padding: 0.1em 0.28em;
+      line-height: 1.24;
       background: linear-gradient(
         155deg,
         #3e0a14 0%,
@@ -355,15 +359,15 @@
     }
 
     .seq-1 { transition-delay: 0.12s; }
-    .seq-2 { transition-delay: 0.32s; }
-    .seq-3 { transition-delay: 0.52s; }
-    .seq-4 { transition-delay: 0.70s; }
-    .seq-5 { transition-delay: 0.90s; }
-    .seq-6 { transition-delay: 1.08s; }
-    .seq-7 { transition-delay: 1.24s; }
-    .seq-8 { transition-delay: 1.42s; }
-    .seq-9 { transition-delay: 1.58s; }
-    .seq-10 { transition-delay: 1.75s; }
+    .seq-2 { transition-delay: 0.30s; }
+    .seq-3 { transition-delay: 0.48s; }
+    .seq-4 { transition-delay: 0.64s; }
+    .seq-5 { transition-delay: 0.82s; }
+    .seq-6 { transition-delay: 0.98s; }
+    .seq-7 { transition-delay: 1.14s; }
+    .seq-8 { transition-delay: 1.30s; }
+    .seq-9 { transition-delay: 1.46s; }
+    .seq-10 { transition-delay: 1.62s; }
 
     /* ==================== STAGE 3: HEIRLOOM STATIONERY UTILITY CARDS ==================== */
     .heirloom-stationery-card {
@@ -618,19 +622,16 @@
         <!-- Hand-Poured Organic Circular Deep Royal Maroon Wax Seal with Embossed Antique Gold Leafing -->
         <svg viewBox="0 0 240 240" class="w-44 h-44 sm:w-52 sm:h-52 select-none" aria-hidden="true">
           <defs>
-            <!-- Soft Warm Cast Shadow onto Champagne Ivory Envelope -->
             <filter id="maroonWaxShadow" x="-22%" y="-22%" width="150%" height="150%">
               <feDropShadow dx="5" dy="10" stdDeviation="7.5" flood-color="#2b040c" flood-opacity="0.45" />
               <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#3e0a14" flood-opacity="0.32" />
             </filter>
 
-            <!-- Embossed Raised Gold Leafing Relief Shadow -->
             <filter id="goldLeafRelief" x="-15%" y="-15%" width="135%" height="135%">
               <feDropShadow dx="1.2" dy="1.9" stdDeviation="1.1" flood-color="#290309" flood-opacity="0.88" />
               <feDropShadow dx="-0.6" dy="-0.6" stdDeviation="0.5" flood-color="#f7e2a0" flood-opacity="0.55" />
             </filter>
 
-            <!-- Thick Outer Wavy Deep Royal Maroon / Crimson-Burgundy Wax Body -->
             <linearGradient id="maroonWaxOuter" x1="16%" y1="10%" x2="86%" y2="90%">
               <stop offset="0%" stop-color="#84182b" />
               <stop offset="26%" stop-color="#630f1e" />
@@ -638,7 +639,6 @@
               <stop offset="100%" stop-color="#3f0712" />
             </linearGradient>
 
-            <!-- Raised Wax Rim Specular Sheen -->
             <linearGradient id="maroonRimSheen" x1="12%" y1="8%" x2="88%" y2="92%">
               <stop offset="0%" stop-color="#b23248" stop-opacity="0.82" />
               <stop offset="38%" stop-color="#761425" stop-opacity="0.42" />
@@ -646,7 +646,6 @@
               <stop offset="100%" stop-color="#240208" stop-opacity="0.85" />
             </linearGradient>
 
-            <!-- Recessed Inner Maroon Wax Disk Surface -->
             <radialGradient id="maroonRecessedDisk" cx="38%" cy="32%" r="68%">
               <stop offset="0%" stop-color="#751425" />
               <stop offset="50%" stop-color="#5b0e1d" />
@@ -654,14 +653,12 @@
               <stop offset="100%" stop-color="#38050e" />
             </radialGradient>
 
-            <!-- Recessed Groove Ring Shading -->
             <linearGradient id="maroonGrooveGrad" x1="15%" y1="15%" x2="85%" y2="85%">
               <stop offset="0%" stop-color="#2e040c" />
               <stop offset="50%" stop-color="#630f1e" />
               <stop offset="100%" stop-color="#9c2439" />
             </linearGradient>
 
-            <!-- Embossed Antique Gold Metallic Leafing Fill -->
             <linearGradient id="antiqueGoldLeaf" x1="15%" y1="10%" x2="85%" y2="92%">
               <stop offset="0%" stop-color="#f2d68a" />
               <stop offset="36%" stop-color="#d8b058" />
@@ -686,7 +683,6 @@
               fill="url(#maroonWaxOuter)"
             />
 
-            <!-- Thick Rounded Wax Rim Specular Bevel -->
             <path
               d="M 115 26
                  C 136 24, 155 35, 173 46
@@ -703,7 +699,6 @@
               stroke-width="6.5"
             />
 
-            <!-- Subtle Organic Wax Pour Highlights Along Outer Rim -->
             <circle cx="111" cy="24" r="3" fill="#b8384e" opacity="0.45" />
             <circle cx="209" cy="112" r="2.6" fill="#9c2439" opacity="0.32" />
             <circle cx="163" cy="212" r="3.2" fill="#84182b" opacity="0.3" />
@@ -717,11 +712,9 @@
 
           <!-- 3. Symmetrical Embossed Antique Gold Leafed Laurel Wreath with Berries -->
           <g filter="url(#goldLeafRelief)" stroke="url(#antiqueGoldLeaf)" fill="url(#antiqueGoldLeaf)">
-            <!-- Left & Right Curved Main Stems Crossing at 6 o'clock -->
             <path d="M 129 178 C 92 175, 62 150, 62 115 C 62 84, 79 65, 97 58" fill="none" stroke-width="2.2" stroke-linecap="round" />
             <path d="M 111 178 C 148 175, 178 150, 178 115 C 178 84, 161 65, 143 58" fill="none" stroke-width="2.2" stroke-linecap="round" />
 
-            <!-- Left Branch Paired Elongated Laurel Leaves -->
             <g stroke-width="0.4">
               <path d="M 97 58 Q 103 52 108 53 Q 104 60 97 58 Z" />
               <path d="M 86 64 Q 87 54 94 52 Q 94 60 86 64 Z" />
@@ -742,7 +735,6 @@
               <path d="M 108 175 Q 112 166 119 168 Q 116 176 108 175 Z" />
             </g>
 
-            <!-- Right Branch Paired Elongated Laurel Leaves (Mirrored around x=120) -->
             <g transform="translate(240, 0) scale(-1, 1)" stroke-width="0.4">
               <path d="M 97 58 Q 103 52 108 53 Q 104 60 97 58 Z" />
               <path d="M 86 64 Q 87 54 94 52 Q 94 60 86 64 Z" />
@@ -763,7 +755,6 @@
               <path d="M 108 175 Q 112 166 119 168 Q 116 176 108 175 Z" />
             </g>
 
-            <!-- Tiny Gold-Leafed Berries Along Both Wreath Stems -->
             <g stroke="none">
               <circle cx="81" cy="70" r="2.2" />
               <circle cx="69" cy="86" r="2.2" />
@@ -772,7 +763,6 @@
               <circle cx="69" cy="145" r="2.2" />
               <circle cx="82" cy="162" r="2.2" />
               <circle cx="98" cy="172" r="2.1" />
-              <!-- Mirrored Right Berries -->
               <circle cx="159" cy="70" r="2.2" />
               <circle cx="171" cy="86" r="2.2" />
               <circle cx="178" cy="105" r="2.3" />
@@ -872,11 +862,11 @@
   </section>
 
   <!-- ==================== TOP BAR (VISIBLE AFTER OPENING) ==================== -->
-  <header class="relative z-20 max-w-2xl mx-auto px-4 pt-4 sm:pt-6 flex items-center justify-between gap-2">
+  <header class="relative z-20 max-w-2xl mx-auto px-4 pt-3 sm:pt-4 flex items-center justify-between gap-2">
     <button
       id="topReplayBtn"
       type="button"
-      class="btn-ivory-outline px-3.5 py-2 rounded-full font-montserrat text-[10px] sm:text-[11px] uppercase tracking-[0.16em] inline-flex items-center gap-1.5"
+      class="btn-ivory-outline px-3.5 py-1.5 rounded-full font-montserrat text-[10px] sm:text-[11px] uppercase tracking-[0.16em] inline-flex items-center gap-1.5"
       title="Replay Envelope Reveal"
     >
       <svg class="w-3.5 h-3.5 text-[#9e7324]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
@@ -889,8 +879,8 @@
       <button
         id="mainSoundToggle"
         type="button"
-        class="btn-ivory-outline px-3 py-2 rounded-full font-montserrat text-[10px] sm:text-[11px] uppercase tracking-[0.14em] inline-flex items-center gap-1.5"
-        aria-label="Toggle chime sound"
+        class="btn-ivory-outline px-3 py-1.5 rounded-full font-montserrat text-[10px] sm:text-[11px] uppercase tracking-[0.14em] inline-flex items-center gap-1.5"
+        aria-label="Toggle temple bell sound"
       >
         <span class="sound-icon-on flex items-center gap-1">
           <svg class="w-3.5 h-3.5 text-[#9e7324]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
@@ -910,7 +900,7 @@
       <button
         id="shareInviteBtn"
         type="button"
-        class="btn-ivory-outline px-3.5 py-2 rounded-full font-montserrat text-[10px] sm:text-[11px] uppercase tracking-[0.16em] inline-flex items-center gap-1.5"
+        class="btn-ivory-outline px-3.5 py-1.5 rounded-full font-montserrat text-[10px] sm:text-[11px] uppercase tracking-[0.16em] inline-flex items-center gap-1.5"
         title="Share Save the Date"
       >
         <svg class="w-3.5 h-3.5 text-[#9e7324]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
@@ -922,18 +912,18 @@
   </header>
 
   <!-- ==================== MAIN INVITATION & GUEST UTILITIES ==================== -->
-  <main class="relative z-10 max-w-2xl mx-auto px-3.5 sm:px-5 pt-4 pb-16 sm:pt-6 sm:pb-24 space-y-7 sm:space-y-9">
+  <main class="relative z-10 max-w-2xl mx-auto px-3.5 sm:px-5 pt-3 pb-16 sm:pt-4 sm:pb-24 space-y-7 sm:space-y-9">
 
     <!-- ==================== STAGE 2: MAIN ROYAL HEIRLOOM INVITATION CARD ==================== -->
-    <article class="heirloom-outer-mat rounded-[30px] p-3 sm:p-5 overflow-hidden">
+    <article class="heirloom-outer-mat rounded-[30px] p-2.5 sm:p-4 overflow-hidden">
       <!-- Outer Gold + Maroon Mat Hairline -->
       <div class="pointer-events-none absolute inset-2 rounded-[24px] border border-[#9e7324]/35"></div>
 
       <!-- Sunlit Alabaster & Champagne Ivory Inner Mughal Palace Arch Card -->
-      <div class="ivory-palace-card rounded-[24px] px-4 py-7 sm:px-10 sm:py-11 text-center overflow-hidden">
+      <div class="ivory-palace-card rounded-[24px] px-3.5 py-7 sm:px-9 sm:py-10 text-center overflow-hidden">
 
         <!-- Ornate Gold-Etched Mughal Corner Scrollwork -->
-        <svg class="w-11 h-11 sm:w-14 sm:h-14 text-[#9e7324]/80 absolute top-3 left-3 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-[#9e7324]/80 absolute top-2.5 left-2.5 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
           <path d="M 6 44 C 6 18, 18 6, 44 6" />
           <path d="M 12 36 C 12 20, 20 12, 36 12" />
           <path d="M 16 16 C 25 16, 30 21, 30 30 C 21 30, 16 25, 16 16 Z" fill="rgba(200,157,66,0.18)" />
@@ -941,7 +931,7 @@
           <path d="M 54 8 C 52 14, 46 16, 42 12" stroke-width="1.1" />
           <circle cx="9" cy="9" r="2.2" fill="#5b0e1d" stroke="none" />
         </svg>
-        <svg class="w-11 h-11 sm:w-14 sm:h-14 text-[#9e7324]/80 absolute top-3 right-3 rotate-90 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-[#9e7324]/80 absolute top-2.5 right-2.5 rotate-90 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
           <path d="M 6 44 C 6 18, 18 6, 44 6" />
           <path d="M 12 36 C 12 20, 20 12, 36 12" />
           <path d="M 16 16 C 25 16, 30 21, 30 30 C 21 30, 16 25, 16 16 Z" fill="rgba(200,157,66,0.18)" />
@@ -949,7 +939,7 @@
           <path d="M 54 8 C 52 14, 46 16, 42 12" stroke-width="1.1" />
           <circle cx="9" cy="9" r="2.2" fill="#5b0e1d" stroke="none" />
         </svg>
-        <svg class="w-11 h-11 sm:w-14 sm:h-14 text-[#9e7324]/80 absolute bottom-3 left-3 -rotate-90 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-[#9e7324]/80 absolute bottom-2.5 left-2.5 -rotate-90 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
           <path d="M 6 44 C 6 18, 18 6, 44 6" />
           <path d="M 12 36 C 12 20, 20 12, 36 12" />
           <path d="M 16 16 C 25 16, 30 21, 30 30 C 21 30, 16 25, 16 16 Z" fill="rgba(200,157,66,0.18)" />
@@ -957,7 +947,7 @@
           <path d="M 54 8 C 52 14, 46 16, 42 12" stroke-width="1.1" />
           <circle cx="9" cy="9" r="2.2" fill="#5b0e1d" stroke="none" />
         </svg>
-        <svg class="w-11 h-11 sm:w-14 sm:h-14 text-[#9e7324]/80 absolute bottom-3 right-3 rotate-180 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-[#9e7324]/80 absolute bottom-2.5 right-2.5 rotate-180 pointer-events-none" viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
           <path d="M 6 44 C 6 18, 18 6, 44 6" />
           <path d="M 12 36 C 12 20, 20 12, 36 12" />
           <path d="M 16 16 C 25 16, 30 21, 30 30 C 21 30, 16 25, 16 16 Z" fill="rgba(200,157,66,0.18)" />
@@ -967,299 +957,279 @@
         </svg>
 
         <!-- Scalloped Indian Mughal Palace Arch Crown with Lotus Finial Jewel -->
-        <div class="relative z-10 mx-auto max-w-md -mt-2 mb-1">
-          <svg viewBox="0 0 420 74" class="w-full h-auto text-[#9e7324]/80" fill="none" stroke="currentColor" aria-hidden="true">
-            <path d="M 14 70 Q 38 70, 58 55 Q 80 40, 104 44 Q 128 28, 154 32 Q 182 15, 210 6 Q 238 15, 266 32 Q 292 28, 316 44 Q 340 40, 362 55 Q 382 70, 406 70" stroke-width="1.5" />
-            <path d="M 32 70 Q 54 66, 74 54 Q 95 43, 116 46 Q 138 33, 162 36 Q 186 22, 210 15 Q 234 22, 258 36 Q 282 33, 304 46 Q 325 43, 346 54 Q 366 66, 388 70" stroke-width="0.95" stroke-opacity="0.55" />
+        <div class="relative z-10 mx-auto max-w-md -mt-2 mb-0">
+          <svg viewBox="0 0 420 56" class="w-full h-auto text-[#9e7324]/80" fill="none" stroke="currentColor" aria-hidden="true">
+            <path d="M 14 54 Q 38 54, 58 42 Q 80 30, 104 34 Q 128 21, 154 24 Q 182 11, 210 5 Q 238 11, 266 24 Q 292 21, 316 34 Q 340 30, 362 42 Q 382 54, 406 54" stroke-width="1.5" />
+            <path d="M 32 54 Q 54 50, 74 41 Q 95 32, 116 35 Q 138 25, 162 27 Q 186 17, 210 12 Q 234 17, 258 27 Q 282 25, 304 35 Q 325 32, 346 41 Q 366 50, 388 54" stroke-width="0.95" stroke-opacity="0.55" />
             <!-- Maroon & Gold Lotus Finial Jewel at Arch Peak -->
-            <path d="M 210 1 L 214 6.5 L 210 12 L 206 6.5 Z" fill="#5b0e1d" stroke="#c89d42" stroke-width="0.9" />
+            <path d="M 210 1 L 214 5.5 L 210 10 L 206 5.5 Z" fill="#5b0e1d" stroke="#c89d42" stroke-width="0.9" />
           </svg>
         </div>
 
-        <!-- SLOT 1: ROYAL PALACE CREST MONOGRAM (TWO CONCENTRIC GOLD RINGS, SCULPTED LAUREL WREATH, SCROLL TENDRILS, ZERO PETALS) -->
-        <div class="seq-slot seq-1 relative z-10 flex justify-center -mt-2 mb-3">
-          <svg viewBox="0 0 360 316" class="w-48 h-auto sm:w-56 drop-shadow-[0_6px_14px_rgba(91,14,29,0.16)] select-none" role="img" aria-label="Royal Gold MH Monogram Crest">
+        <!-- SLOT 1: ELEVATED EMBOSSED ANTIQUE GOLD LORD GANESHA EMBLEM & DEVANAGARI MANTRA -->
+        <div class="seq-slot seq-1 relative z-10 flex flex-col items-center -mt-3 sm:-mt-4 mb-4 sm:mb-5">
+          <!-- Sculpted Embossed Antique Gold & Maroon Inlay Seated Lord Ganesha Icon -->
+          <svg viewBox="0 0 240 245" class="w-24 h-auto sm:w-28 drop-shadow-[0_4px_10px_rgba(91,14,29,0.18)] select-none" role="img" aria-label="Embossed Antique Gold Lord Ganesha Emblem">
             <defs>
-              <linearGradient id="crestGoldMain" x1="12%" y1="6%" x2="88%" y2="94%">
-                <stop offset="0%" stop-color="#f7e2a0" />
-                <stop offset="22%" stop-color="#e6c372" />
-                <stop offset="46%" stop-color="#c89d42" />
-                <stop offset="68%" stop-color="#efd185" />
-                <stop offset="86%" stop-color="#9e7324" />
+              <linearGradient id="ganeshFoilBody" x1="16%" y1="8%" x2="86%" y2="92%">
+                <stop offset="0%" stop-color="#faebc0" />
+                <stop offset="24%" stop-color="#e6c372" />
+                <stop offset="52%" stop-color="#c89d42" />
+                <stop offset="78%" stop-color="#9e7324" />
                 <stop offset="100%" stop-color="#755213" />
               </linearGradient>
 
-              <linearGradient id="crestGoldBevel" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#faebc0" />
-                <stop offset="30%" stop-color="#e6c372" />
-                <stop offset="58%" stop-color="#9e7324" />
-                <stop offset="82%" stop-color="#edd084" />
-                <stop offset="100%" stop-color="#6e4b10" />
+              <linearGradient id="ganeshFoilLight" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fff4d1" />
+                <stop offset="45%" stop-color="#e8c675" />
+                <stop offset="100%" stop-color="#a87c28" />
               </linearGradient>
 
-              <linearGradient id="crestGoldShade" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#c89d42" />
-                <stop offset="55%" stop-color="#9e7324" />
-                <stop offset="100%" stop-color="#704d11" />
-              </linearGradient>
-
-              <filter id="crest3DShadow" x="-12%" y="-12%" width="126%" height="126%">
-                <feDropShadow dx="1.2" dy="2.4" stdDeviation="1.6" flood-color="#4e101c" flood-opacity="0.28" />
+              <filter id="ganeshEmbossedRelief" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="1.2" dy="2.2" stdDeviation="1.4" flood-color="#4e101c" flood-opacity="0.28" />
+                <feDropShadow dx="-0.6" dy="-0.7" stdDeviation="0.6" flood-color="#fff8e3" flood-opacity="0.85" />
               </filter>
-
-              <g id="goldLeaf">
-                <path d="M 0 0 C 4 -7, 13 -10, 22 -5 C 14 -2, 6 0, 0 0 Z" fill="url(#crestGoldMain)" />
-                <path d="M 0 0 C 6 0, 14 -2, 22 -5 C 15 3, 6 4, 0 0 Z" fill="url(#crestGoldShade)" />
-                <path d="M 1 0 Q 11 -2.5, 20 -4.8" fill="none" stroke="#faebc0" stroke-opacity="0.7" stroke-width="0.55" />
-              </g>
             </defs>
 
-            <!-- A. EXTERIOR SYMMETRICAL LAUREL WREATH + OUTWARD SPIRAL TENDRILS (ZERO PETALS) -->
-            <g filter="url(#crest3DShadow)">
+            <g filter="url(#ganeshEmbossedRelief)">
+              <!-- 1. Tiered Temple Mukut (Crown) with Maroon Jewel Inlay -->
               <path
-                d="M 188 273 C 142 271, 96 247, 74 205 C 53 163, 56 108, 86 68 C 106 42, 132 29, 158 25"
-                fill="none"
-                stroke="url(#crestGoldMain)"
-                stroke-width="2.4"
-                stroke-linecap="round"
-              />
-              <path
-                d="M 172 273 C 218 271, 264 247, 286 205 C 307 163, 304 108, 274 68 C 254 42, 228 29, 202 25"
-                fill="none"
-                stroke="url(#crestGoldMain)"
-                stroke-width="2.4"
-                stroke-linecap="round"
-              />
-
-              <!-- Outward Spiral Scroll Tendrils (Midpoints + Lower Base) -->
-              <path
-                d="M 63 158 C 46 144, 24 142, 19 156 C 15 167, 25 176, 33 172 C 38 169, 38 162, 33 160 C 29 159, 27 163, 30 166"
-                fill="none"
-                stroke="url(#crestGoldMain)"
-                stroke-width="2.1"
-                stroke-linecap="round"
-              />
-              <path
-                d="M 297 158 C 314 144, 336 142, 341 156 C 345 167, 335 176, 327 172 C 322 169, 322 162, 327 160 C 331 159, 333 163, 330 166"
-                fill="none"
-                stroke="url(#crestGoldMain)"
-                stroke-width="2.1"
-                stroke-linecap="round"
-              />
-              <path
-                d="M 96 239 C 80 236, 68 242, 68 250 C 68 255, 74 257, 77 253"
-                fill="none"
-                stroke="url(#crestGoldMain)"
-                stroke-width="1.8"
-                stroke-linecap="round"
-              />
-              <path
-                d="M 264 239 C 280 236, 292 242, 292 250 C 292 255, 286 257, 283 253"
-                fill="none"
-                stroke="url(#crestGoldMain)"
-                stroke-width="1.8"
-                stroke-linecap="round"
-              />
-
-              <!-- Left Wreath Paired Metallic Gold Leaves -->
-              <g>
-                <use href="#goldLeaf" transform="translate(174, 274) rotate(138) scale(0.95)" />
-                <use href="#goldLeaf" transform="translate(186, 274) rotate(42) scale(0.95)" />
-
-                <use href="#goldLeaf" transform="translate(160, 272) rotate(168) scale(1.08)" />
-                <use href="#goldLeaf" transform="translate(157, 270) rotate(212) scale(0.96)" />
-
-                <use href="#goldLeaf" transform="translate(133, 263) rotate(185) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(131, 261) rotate(228) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(107, 246) rotate(205) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(106, 244) rotate(246) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(85, 222) rotate(224) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(86, 220) rotate(264) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(70, 193) rotate(242) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(72, 191) rotate(282) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(63, 161) rotate(262) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(65, 159) rotate(300) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(64, 129) rotate(280) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(67, 128) rotate(318) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(74, 97) rotate(298) scale(1.1)" />
-                <use href="#goldLeaf" transform="translate(77, 97) rotate(336) scale(0.96)" />
-
-                <use href="#goldLeaf" transform="translate(91, 69) rotate(316) scale(1.06)" />
-                <use href="#goldLeaf" transform="translate(95, 70) rotate(354) scale(0.94)" />
-
-                <use href="#goldLeaf" transform="translate(116, 46) rotate(335) scale(1.02)" />
-                <use href="#goldLeaf" transform="translate(119, 48) rotate(12) scale(0.92)" />
-
-                <use href="#goldLeaf" transform="translate(144, 31) rotate(352) scale(0.98)" />
-                <use href="#goldLeaf" transform="translate(146, 34) rotate(24) scale(0.86)" />
-              </g>
-
-              <!-- Right Wreath Paired Metallic Gold Leaves (Mirrored cleanly around x=180) -->
-              <g transform="translate(360, 0) scale(-1, 1)">
-                <use href="#goldLeaf" transform="translate(160, 272) rotate(168) scale(1.08)" />
-                <use href="#goldLeaf" transform="translate(157, 270) rotate(212) scale(0.96)" />
-
-                <use href="#goldLeaf" transform="translate(133, 263) rotate(185) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(131, 261) rotate(228) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(107, 246) rotate(205) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(106, 244) rotate(246) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(85, 222) rotate(224) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(86, 220) rotate(264) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(70, 193) rotate(242) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(72, 191) rotate(282) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(63, 161) rotate(262) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(65, 159) rotate(300) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(64, 129) rotate(280) scale(1.12)" />
-                <use href="#goldLeaf" transform="translate(67, 128) rotate(318) scale(0.98)" />
-
-                <use href="#goldLeaf" transform="translate(74, 97) rotate(298) scale(1.1)" />
-                <use href="#goldLeaf" transform="translate(77, 97) rotate(336) scale(0.96)" />
-
-                <use href="#goldLeaf" transform="translate(91, 69) rotate(316) scale(1.06)" />
-                <use href="#goldLeaf" transform="translate(95, 70) rotate(354) scale(0.94)" />
-
-                <use href="#goldLeaf" transform="translate(116, 46) rotate(335) scale(1.02)" />
-                <use href="#goldLeaf" transform="translate(119, 48) rotate(12) scale(0.92)" />
-
-                <use href="#goldLeaf" transform="translate(144, 31) rotate(352) scale(0.98)" />
-                <use href="#goldLeaf" transform="translate(146, 34) rotate(24) scale(0.86)" />
-              </g>
-            </g>
-
-            <!-- B. TWO CRISP CONCENTRIC 3D METALLIC GOLD RINGS -->
-            <g filter="url(#crest3DShadow)">
-              <circle cx="180" cy="154" r="102" fill="none" stroke="url(#crestGoldBevel)" stroke-width="6.2" />
-              <circle cx="180" cy="154" r="104.2" fill="none" stroke="#faebc0" stroke-opacity="0.65" stroke-width="0.9" />
-              <circle cx="180" cy="154" r="92.5" fill="none" stroke="url(#crestGoldMain)" stroke-width="2.5" />
-            </g>
-
-            <!-- C. INTERLOCKED STAGGERED ROMAN SERIF 'MH' INSIDE DOUBLE RING -->
-            <g filter="url(#crest3DShadow)">
-              <path
-                d="M 118 100
-                   L 139 100
-                   L 164 159
-                   L 188 100
-                   L 209 100
-                   C 203 102, 200 105, 200 112
-                   L 200 150
-                   L 190 150
-                   L 190 118
-                   L 164 179
-                   L 161 179
-                   L 135 119
-                   L 135 182
-                   C 135 189, 138 192, 144 194
-                   L 118 194
-                   C 124 192, 127 189, 127 182
-                   L 127 112
-                   C 127 105, 124 102, 118 100 Z"
-                fill="url(#crestGoldBevel)"
+                d="M 120 12
+                   C 124 17, 127 21, 125 25
+                   L 115 25
+                   C 113 21, 116 17, 120 12 Z"
+                fill="url(#ganeshFoilLight)"
                 stroke="#755213"
                 stroke-width="0.9"
-                stroke-linejoin="round"
               />
               <path
-                d="M 190 167
-                   L 200 167
-                   L 200 182
-                   C 200 189, 203 192, 209 194
-                   L 184 194
-                   C 188 192, 190 189, 190 182 Z"
-                fill="url(#crestGoldBevel)"
+                d="M 94 56
+                   C 94 40, 104 27, 120 26
+                   C 136 27, 146 40, 146 56
+                   C 136 51, 104 51, 94 56 Z"
+                fill="url(#ganeshFoilBody)"
                 stroke="#755213"
-                stroke-width="0.9"
-                stroke-linejoin="round"
+                stroke-width="1"
               />
+              <path d="M 98 39 Q 120 33, 142 39" fill="none" stroke="#5b0e1d" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M 96 47 Q 120 41, 144 47" fill="none" stroke="#5b0e1d" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M 120 31 C 125 36, 125 43, 120 48 C 115 43, 115 36, 120 31 Z" fill="#5b0e1d" stroke="#faebc0" stroke-width="0.8" />
+
+              <!-- 2. Left & Right Sculpted Ears with Maroon Inner Inlay -->
               <path
-                d="M 173 141
-                   L 184 128
-                   L 184 154
-                   L 223 154
-                   L 223 123
-                   C 223 116, 220 113, 214 111
-                   L 242 111
-                   C 236 113, 233 116, 233 123
-                   L 233 194
-                   C 233 201, 236 204, 242 206
-                   L 214 206
-                   C 220 204, 223 201, 223 194
-                   L 223 162
-                   L 184 162
-                   L 184 207
-                   C 184 214, 187 217, 193 219
-                   L 165 219
-                   C 171 217, 174 214, 174 207
-                   L 174 141 Z"
-                fill="url(#crestGoldMain)"
+                d="M 95 62
+                   C 84 54, 67 53, 58 58
+                   C 63 66, 62 76, 67 84
+                   C 72 93, 76 101, 80 107
+                   C 87 103, 93 96, 96 89 Z"
+                fill="url(#ganeshFoilBody)"
                 stroke="#755213"
-                stroke-width="0.95"
+                stroke-width="1.05"
+                stroke-linejoin="round"
+              />
+              <path d="M 88 68 C 79 65, 72 68, 70 74 C 76 74, 82 77, 86 82" fill="none" stroke="#5b0e1d" stroke-width="1.5" stroke-linecap="round" />
+
+              <path
+                d="M 145 62
+                   C 156 54, 173 53, 182 58
+                   C 177 66, 178 76, 173 84
+                   C 168 93, 164 101, 160 107
+                   C 153 103, 147 96, 144 89 Z"
+                fill="url(#ganeshFoilBody)"
+                stroke="#755213"
+                stroke-width="1.05"
+                stroke-linejoin="round"
+              />
+              <path d="M 152 68 C 161 65, 168 68, 170 74 C 164 74, 158 77, 154 82" fill="none" stroke="#5b0e1d" stroke-width="1.5" stroke-linecap="round" />
+
+              <!-- 3. Head & Graceful Right-Curved Trunk Holding Modak -->
+              <path
+                d="M 94 64
+                   C 94 52, 146 52, 146 64
+                   C 148 76, 144 89, 136 96
+                   C 132 103, 134 111, 143 111
+                   C 155 111, 169 111, 176 122
+                   C 180 128, 176 135, 170 133
+                   C 166 131, 164 123, 154 122
+                   C 143 121, 136 129, 123 129
+                   C 108 129, 98 117, 98 100
+                   C 98 93, 94 82, 94 64 Z"
+                fill="url(#ganeshFoilLight)"
+                stroke="#755213"
+                stroke-width="1.05"
+                stroke-linejoin="round"
+              />
+
+              <!-- Tilak, Brows, Eyes, Tusks & Trunk Groove -->
+              <path d="M 116 58 L 116 67 Q 120 70, 124 67 L 124 58" fill="none" stroke="#5b0e1d" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="120" cy="63" r="1.4" fill="#5b0e1d" />
+              <path d="M 102 72 Q 108 67, 114 72" fill="none" stroke="#5b0e1d" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M 126 72 Q 132 67, 138 72" fill="none" stroke="#5b0e1d" stroke-width="1.6" stroke-linecap="round" />
+              <ellipse cx="108" cy="76" rx="3.4" ry="2.1" fill="#5b0e1d" />
+              <circle cx="107.2" cy="75.4" r="0.8" fill="#faebc0" />
+              <ellipse cx="132" cy="76" rx="3.4" ry="2.1" fill="#5b0e1d" />
+              <circle cx="131.2" cy="75.4" r="0.8" fill="#faebc0" />
+
+              <path d="M 116 86 Q 120 88, 123 85" fill="none" stroke="#5b0e1d" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M 117 91 Q 120 93, 122 90" fill="none" stroke="#5b0e1d" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M 118 97 C 117 110, 123 119, 136 118 C 149 117, 161 115, 169 124" fill="none" stroke="#5b0e1d" stroke-width="1.6" stroke-linecap="round" />
+
+              <!-- Left & Right Ivory Tusks -->
+              <path d="M 101 94 L 93 101 L 103 99 Z" fill="#fffdf9" stroke="#755213" stroke-width="0.7" />
+              <path d="M 138 94 L 144 98 L 136 98 Z" fill="#fffdf9" stroke="#755213" stroke-width="0.7" />
+
+              <!-- 4. Raised Abhaya Mudra Blessing Hand (Viewer's Left) -->
+              <path
+                d="M 65 103
+                   C 62 103, 60 107, 60 113
+                   L 58 124
+                   C 56 134, 61 143, 69 143
+                   C 77 143, 82 135, 81 124
+                   C 81 119, 78 117, 75 119
+                   L 74 123
+                   L 72 107
+                   C 72 103, 68 102, 65 103 Z"
+                fill="url(#ganeshFoilLight)"
+                stroke="#755213"
+                stroke-width="1"
+                stroke-linejoin="round"
+              />
+              <path d="M 65 127 C 66 131, 69 133, 72 132" fill="none" stroke="#5b0e1d" stroke-width="1.3" stroke-linecap="round" />
+
+              <!-- 5. Modak Bowl & Sweet in Viewer's Right Hand -->
+              <path
+                d="M 164 137
+                   C 166 130, 176 129, 181 136
+                   C 185 135, 191 134, 194 136
+                   C 191 143, 184 148, 175 148
+                   C 167 148, 163 143, 164 137 Z"
+                fill="url(#ganeshFoilLight)"
+                stroke="#755213"
+                stroke-width="1"
+                stroke-linejoin="round"
+              />
+              <path d="M 167 138 Q 175 142, 184 138" fill="none" stroke="#5b0e1d" stroke-width="1.3" stroke-linecap="round" />
+
+              <!-- 6. Torso, Sacred Thread (Janeu), Necklace & Belly -->
+              <path
+                d="M 95 109
+                   C 88 121, 82 137, 83 152
+                   C 84 170, 100 180, 120 180
+                   C 140 180, 156 170, 157 152
+                   C 158 140, 154 130, 148 123
+                   C 141 129, 132 132, 122 132
+                   C 110 132, 101 123, 95 109 Z"
+                fill="url(#ganeshFoilBody)"
+                stroke="#755213"
+                stroke-width="1.05"
+                stroke-linejoin="round"
+              />
+              <path d="M 105 129 Q 116 142, 129 131" fill="none" stroke="#5b0e1d" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M 101 134 Q 117 149, 133 133" fill="none" stroke="#5b0e1d" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M 96 121 C 102 144, 114 159, 137 167" fill="none" stroke="#5b0e1d" stroke-width="1.7" stroke-linecap="round" />
+              <circle cx="122" cy="164" r="2.2" fill="#5b0e1d" />
+
+              <!-- 7. Lotus-Folded Legs & Ornamental Dhoti Border -->
+              <path
+                d="M 82 150
+                   C 65 149, 52 160, 54 176
+                   C 56 192, 74 202, 98 201
+                   C 106 201, 113 197, 118 192
+                   C 111 187, 94 185, 84 174
+                   C 81 166, 81 158, 82 150 Z"
+                fill="url(#ganeshFoilBody)"
+                stroke="#755213"
+                stroke-width="1.05"
                 stroke-linejoin="round"
               />
               <path
-                d="M 183 156 L 224 156"
-                fill="none"
-                stroke="#faebc0"
-                stroke-opacity="0.78"
-                stroke-width="1.1"
+                d="M 158 150
+                   C 175 149, 188 160, 186 176
+                   C 184 192, 166 202, 142 201
+                   C 134 201, 127 197, 122 192
+                   C 129 187, 146 185, 156 174
+                   C 159 166, 159 158, 158 150 Z"
+                fill="url(#ganeshFoilBody)"
+                stroke="#755213"
+                stroke-width="1.05"
+                stroke-linejoin="round"
               />
+              <path d="M 66 168 Q 80 163, 92 175" fill="none" stroke="#5b0e1d" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M 174 168 Q 160 163, 148 175" fill="none" stroke="#5b0e1d" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M 76 184 Q 90 192, 105 188" fill="none" stroke="#5b0e1d" stroke-width="1.4" stroke-linecap="round" />
+              <path d="M 164 184 Q 150 192, 135 188" fill="none" stroke="#5b0e1d" stroke-width="1.4" stroke-linecap="round" />
+
+              <!-- Center Dhoti Pleat Lotus Finial -->
+              <path
+                d="M 111 194
+                   L 129 194
+                   L 127 210
+                   L 120 223
+                   L 113 210 Z"
+                fill="url(#ganeshFoilLight)"
+                stroke="#755213"
+                stroke-width="1"
+                stroke-linejoin="round"
+              />
+              <path d="M 120 197 L 120 215" stroke="#5b0e1d" stroke-width="1.4" stroke-linecap="round" />
             </g>
           </svg>
+
+          <!-- Sacred Two-Line Sanskrit Devanagari Mantra -->
+          <p class="font-devanagari text-[14px] sm:text-[15.5px] font-semibold text-[#5b0e1d] leading-relaxed tracking-wide mt-1 px-2">
+            वक्रतुंड महाकाय, सूर्य कोटि समप्रभः।<br />
+            निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा।।
+          </p>
         </div>
 
         <!-- SLOT 2: SAVE THE DATE HEADER -->
-        <div class="seq-slot seq-2 relative z-10 mb-5">
-          <p class="font-cinzel text-sm sm:text-base font-bold uppercase tracking-[0.42em] gold-heirloom-text">
+        <div class="seq-slot seq-2 relative z-10 mb-4 sm:mb-5">
+          <p class="font-cinzel text-[16px] sm:text-[20px] font-bold uppercase tracking-[0.34em] gold-heirloom-text">
             Save The Date
           </p>
-          <div class="gold-rule mt-2.5">
+          <div class="gold-rule mt-2">
             <span class="w-1.5 h-1.5 rotate-45 bg-[#5b0e1d] inline-block"></span>
           </div>
         </div>
 
         <!-- SLOT 3: PARENTS' NAMES (Clean, Wide-Spaced All-Caps Sans-Serif) -->
         <div class="seq-slot seq-3 relative z-10 mb-2">
-          <p class="font-montserrat text-[11px] sm:text-[12.5px] font-medium uppercase tracking-[0.26em] text-[#3e0a14] leading-relaxed">
+          <p class="font-montserrat text-[12.5px] sm:text-[14px] font-medium uppercase tracking-[0.22em] text-[#3e0a14] leading-relaxed">
             Mrs. Ritu Agrawal &amp;<br />
             Mr. Alok Prakash Agrawal
           </p>
         </div>
 
         <!-- SLOT 4: INVITATION LINE -->
-        <div class="seq-slot seq-4 relative z-10 mb-5 sm:mb-6">
-          <p class="font-cormorant italic text-lg sm:text-[21px] text-[#5b0e1d]/85 font-medium">
+        <div class="seq-slot seq-4 relative z-10 mb-4 sm:mb-5">
+          <p class="font-cormorant italic text-[16px] sm:text-[18px] text-[#5b0e1d]/90 font-medium">
             request the pleasure of your company at the wedding of
           </p>
         </div>
 
-        <!-- SLOT 5: COUPLE'S NAMES (Ornate Royal Gold-and-Maroon Calligraphy) -->
-        <div class="seq-slot seq-5 relative z-10 my-4 sm:my-6 space-y-0.5">
-          <h1 class="font-script text-[46px] sm:text-[62px] leading-[1.12] royal-couple-gradient py-0.5">
+        <!-- SLOT 5: COUPLE'S NAMES (Ornate Royal Gold-and-Maroon Calligraphy, Single-Line Fit on Mobile) -->
+        <div class="seq-slot seq-5 relative z-10 my-4 sm:my-5 flex flex-col items-center w-full overflow-visible">
+          <h1
+            class="font-script whitespace-nowrap royal-couple-gradient px-3 sm:px-6 py-0.5 overflow-visible"
+            style="font-size: clamp(2.45rem, 9.6vw, 5.15rem);"
+          >
             Manu Agrawal
           </h1>
-          <div class="flex items-center justify-center gap-3 py-0.5">
-            <span class="h-px w-10 bg-gradient-to-r from-transparent to-[#c89d42]"></span>
+          <div class="flex items-center justify-center gap-3 my-0.5">
+            <span class="h-px w-12 bg-gradient-to-r from-transparent to-[#c89d42]"></span>
             <span class="font-cinzel-dec text-xl sm:text-2xl font-bold gold-heirloom-text">&amp;</span>
-            <span class="h-px w-10 bg-gradient-to-l from-transparent to-[#c89d42]"></span>
+            <span class="h-px w-12 bg-gradient-to-l from-transparent to-[#c89d42]"></span>
           </div>
-          <h2 class="font-script text-[46px] sm:text-[62px] leading-[1.12] royal-couple-gradient py-0.5">
+          <h2
+            class="font-script whitespace-nowrap royal-couple-gradient px-3 sm:px-6 py-0.5 overflow-visible"
+            style="font-size: clamp(2.45rem, 9.6vw, 5.15rem);"
+          >
             Harshita Agrawal
           </h2>
         </div>
 
         <!-- SLOT 6: DECORATIVE GOLDEN MUGHAL DIVIDER ORNAMENT -->
-        <div class="seq-slot seq-6 relative z-10 my-5 sm:my-6 flex justify-center">
+        <div class="seq-slot seq-6 relative z-10 my-4 sm:my-5 flex justify-center">
           <svg viewBox="0 0 260 24" class="w-56 sm:w-64 h-6 text-[#9e7324]" fill="none" aria-hidden="true">
             <line x1="8" y1="12" x2="98" y2="12" stroke="currentColor" stroke-opacity="0.6" stroke-width="1" />
             <line x1="162" y1="12" x2="252" y2="12" stroke="currentColor" stroke-opacity="0.6" stroke-width="1" />
@@ -1271,34 +1241,34 @@
           </svg>
         </div>
 
-        <!-- SLOT 7: DATE & VENUE BLOCK -->
-        <div class="seq-slot seq-7 relative z-10 space-y-4 my-5">
+        <!-- SLOT 7: DATE & VENUE BLOCK (Refined Visual Weight Below Couple Names) -->
+        <div class="seq-slot seq-7 relative z-10 space-y-4 my-4 sm:my-5">
           <!-- Date Highlight Box -->
-          <div class="inline-block px-5 sm:px-8 py-3.5 rounded-2xl border border-[#c89d42]/70 bg-gradient-to-b from-[#fffdf9] to-[#f2e7d5] shadow-[0_6px_20px_rgba(91,14,29,0.08),inset_0_1px_0_rgba(255,255,255,0.95)]">
-            <p class="font-cinzel text-lg sm:text-2xl font-bold tracking-[0.16em] text-[#5b0e1d]">
+          <div class="inline-block px-5 sm:px-7 py-2.5 sm:py-3 rounded-2xl border border-[#c89d42]/65 bg-gradient-to-b from-[#fffdf9] to-[#f2e7d5] shadow-[0_6px_20px_rgba(91,14,29,0.07),inset_0_1px_0_rgba(255,255,255,0.95)]">
+            <p class="font-cinzel text-base sm:text-xl font-semibold tracking-[0.16em] text-[#5b0e1d]/90 leading-snug">
               MONDAY <br /> 25 JANUARY 2027
             </p>
           </div>
 
           <!-- Venue -->
           <div class="space-y-1 pt-1 max-w-md mx-auto">
-            <p class="font-montserrat text-[10px] font-semibold uppercase tracking-[0.3em] text-[#9e7324]">
+            <p class="font-montserrat text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.3em] text-[#9e7324]/90">
               Venue
             </p>
-            <p class="font-cinzel text-lg sm:text-xl font-bold tracking-[0.14em] text-[#3e0a14]">
+            <p class="font-cinzel text-[15px] sm:text-lg font-semibold tracking-[0.14em] text-[#3e0a14]/90">
               SRS MEMORIES, FIROZABAD
             </p>
-            <p class="font-cormorant italic text-base sm:text-[17px] text-[#5b0e1d]/85 leading-snug">
+            <p class="font-cormorant italic text-[16px] sm:text-[18px] text-[#5b0e1d]/80 leading-snug">
               SRS Memories Forever, Agra Rd, Dholpura, Firozabad, Uttar Pradesh 283203
             </p>
           </div>
         </div>
 
         <!-- SLOT 8: WEDDING HASHTAG (#ManHarPal in Royal Gold-and-Maroon Lettering) -->
-        <div class="seq-slot seq-8 relative z-10 pt-2 pb-3">
+        <div class="seq-slot seq-8 relative z-10 pt-2.5 pb-2.5">
           <div class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full border border-[#c89d42] bg-[#fbf7f0] shadow-[0_6px_18px_rgba(91,14,29,0.1)]">
             <span class="w-1.5 h-1.5 rounded-full bg-[#5b0e1d]"></span>
-            <span class="font-cinzel-dec text-sm sm:text-base font-bold tracking-[0.16em] royal-couple-gradient">
+            <span class="font-cinzel-dec text-base sm:text-lg font-bold tracking-[0.16em] royal-couple-gradient">
               #ManHarPal
             </span>
             <span class="w-1.5 h-1.5 rounded-full bg-[#5b0e1d]"></span>
@@ -1307,7 +1277,7 @@
 
         <!-- SLOT 9: CLOSING LINE -->
         <div class="seq-slot seq-9 relative z-10 pt-2">
-          <p class="font-cinzel text-xs sm:text-[13px] font-semibold uppercase tracking-[0.26em] text-[#5b0e1d]">
+          <p class="font-cinzel text-xs sm:text-sm font-semibold uppercase tracking-[0.26em] text-[#5b0e1d]">
             Formal Invitation to Follow
           </p>
         </div>
@@ -1537,14 +1507,247 @@
       </div>
     </section>
 
-    <!-- ==================== 4. FOOTER CONTROLS WITH SMALL MH CREST ==================== -->
+    <!-- ==================== 4. FOOTER CONTROLS WITH RELOCATED ROYAL MH MONOGRAM CREST & CLOSING TEXT ==================== -->
     <footer class="pt-4 text-center space-y-5">
-      <!-- Small Heirloom MH Crest -->
+      <!-- Relocated Full 3D Metallic Gold MH Crest Monogram -->
       <div class="flex justify-center">
-        <svg viewBox="0 0 120 120" class="w-16 h-16 drop-shadow-[0_3px_8px_rgba(91,14,29,0.14)]" aria-hidden="true">
-          <circle cx="60" cy="60" r="46" fill="none" stroke="#c89d42" stroke-width="2.5" />
-          <circle cx="60" cy="60" r="40" fill="none" stroke="#9e7324" stroke-width="1.2" />
-          <text x="60" y="68" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="28" fill="#5b0e1d" letter-spacing="1">MH</text>
+        <svg viewBox="0 0 360 316" class="w-44 h-auto sm:w-52 drop-shadow-[0_6px_14px_rgba(91,14,29,0.16)] select-none" role="img" aria-label="Royal Gold MH Monogram Crest">
+          <defs>
+            <linearGradient id="crestGoldMain" x1="12%" y1="6%" x2="88%" y2="94%">
+              <stop offset="0%" stop-color="#f7e2a0" />
+              <stop offset="22%" stop-color="#e6c372" />
+              <stop offset="46%" stop-color="#c89d42" />
+              <stop offset="68%" stop-color="#efd185" />
+              <stop offset="86%" stop-color="#9e7324" />
+              <stop offset="100%" stop-color="#755213" />
+            </linearGradient>
+
+            <linearGradient id="crestGoldBevel" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#faebc0" />
+              <stop offset="30%" stop-color="#e6c372" />
+              <stop offset="58%" stop-color="#9e7324" />
+              <stop offset="82%" stop-color="#edd084" />
+              <stop offset="100%" stop-color="#6e4b10" />
+            </linearGradient>
+
+            <linearGradient id="crestGoldShade" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#c89d42" />
+              <stop offset="55%" stop-color="#9e7324" />
+              <stop offset="100%" stop-color="#704d11" />
+            </linearGradient>
+
+            <filter id="crest3DShadow" x="-12%" y="-12%" width="126%" height="126%">
+              <feDropShadow dx="1.2" dy="2.4" stdDeviation="1.6" flood-color="#4e101c" flood-opacity="0.28" />
+            </filter>
+
+            <g id="goldLeaf">
+              <path d="M 0 0 C 4 -7, 13 -10, 22 -5 C 14 -2, 6 0, 0 0 Z" fill="url(#crestGoldMain)" />
+              <path d="M 0 0 C 6 0, 14 -2, 22 -5 C 15 3, 6 4, 0 0 Z" fill="url(#crestGoldShade)" />
+              <path d="M 1 0 Q 11 -2.5, 20 -4.8" fill="none" stroke="#faebc0" stroke-opacity="0.7" stroke-width="0.55" />
+            </g>
+          </defs>
+
+          <!-- A. EXTERIOR SYMMETRICAL LAUREL WREATH + OUTWARD SPIRAL TENDRILS -->
+          <g filter="url(#crest3DShadow)">
+            <path
+              d="M 188 273 C 142 271, 96 247, 74 205 C 53 163, 56 108, 86 68 C 106 42, 132 29, 158 25"
+              fill="none"
+              stroke="url(#crestGoldMain)"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+            <path
+              d="M 172 273 C 218 271, 264 247, 286 205 C 307 163, 304 108, 274 68 C 254 42, 228 29, 202 25"
+              fill="none"
+              stroke="url(#crestGoldMain)"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+
+            <!-- Outward Spiral Scroll Tendrils -->
+            <path
+              d="M 63 158 C 46 144, 24 142, 19 156 C 15 167, 25 176, 33 172 C 38 169, 38 162, 33 160 C 29 159, 27 163, 30 166"
+              fill="none"
+              stroke="url(#crestGoldMain)"
+              stroke-width="2.1"
+              stroke-linecap="round"
+            />
+            <path
+              d="M 297 158 C 314 144, 336 142, 341 156 C 345 167, 335 176, 327 172 C 322 169, 322 162, 327 160 C 331 159, 333 163, 330 166"
+              fill="none"
+              stroke="url(#crestGoldMain)"
+              stroke-width="2.1"
+              stroke-linecap="round"
+            />
+            <path
+              d="M 96 239 C 80 236, 68 242, 68 250 C 68 255, 74 257, 77 253"
+              fill="none"
+              stroke="url(#crestGoldMain)"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+            <path
+              d="M 264 239 C 280 236, 292 242, 292 250 C 292 255, 286 257, 283 253"
+              fill="none"
+              stroke="url(#crestGoldMain)"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+
+            <!-- Left Wreath Paired Metallic Gold Leaves -->
+            <g>
+              <use href="#goldLeaf" transform="translate(174, 274) rotate(138) scale(0.95)" />
+              <use href="#goldLeaf" transform="translate(186, 274) rotate(42) scale(0.95)" />
+
+              <use href="#goldLeaf" transform="translate(160, 272) rotate(168) scale(1.08)" />
+              <use href="#goldLeaf" transform="translate(157, 270) rotate(212) scale(0.96)" />
+
+              <use href="#goldLeaf" transform="translate(133, 263) rotate(185) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(131, 261) rotate(228) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(107, 246) rotate(205) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(106, 244) rotate(246) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(85, 222) rotate(224) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(86, 220) rotate(264) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(70, 193) rotate(242) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(72, 191) rotate(282) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(63, 161) rotate(262) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(65, 159) rotate(300) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(64, 129) rotate(280) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(67, 128) rotate(318) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(74, 97) rotate(298) scale(1.1)" />
+              <use href="#goldLeaf" transform="translate(77, 97) rotate(336) scale(0.96)" />
+
+              <use href="#goldLeaf" transform="translate(91, 69) rotate(316) scale(1.06)" />
+              <use href="#goldLeaf" transform="translate(95, 70) rotate(354) scale(0.94)" />
+
+              <use href="#goldLeaf" transform="translate(116, 46) rotate(335) scale(1.02)" />
+              <use href="#goldLeaf" transform="translate(119, 48) rotate(12) scale(0.92)" />
+
+              <use href="#goldLeaf" transform="translate(144, 31) rotate(352) scale(0.98)" />
+              <use href="#goldLeaf" transform="translate(146, 34) rotate(24) scale(0.86)" />
+            </g>
+
+            <!-- Right Wreath Paired Metallic Gold Leaves (Mirrored around x=180) -->
+            <g transform="translate(360, 0) scale(-1, 1)">
+              <use href="#goldLeaf" transform="translate(160, 272) rotate(168) scale(1.08)" />
+              <use href="#goldLeaf" transform="translate(157, 270) rotate(212) scale(0.96)" />
+
+              <use href="#goldLeaf" transform="translate(133, 263) rotate(185) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(131, 261) rotate(228) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(107, 246) rotate(205) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(106, 244) rotate(246) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(85, 222) rotate(224) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(86, 220) rotate(264) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(70, 193) rotate(242) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(72, 191) rotate(282) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(63, 161) rotate(262) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(65, 159) rotate(300) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(64, 129) rotate(280) scale(1.12)" />
+              <use href="#goldLeaf" transform="translate(67, 128) rotate(318) scale(0.98)" />
+
+              <use href="#goldLeaf" transform="translate(74, 97) rotate(298) scale(1.1)" />
+              <use href="#goldLeaf" transform="translate(77, 97) rotate(336) scale(0.96)" />
+
+              <use href="#goldLeaf" transform="translate(91, 69) rotate(316) scale(1.06)" />
+              <use href="#goldLeaf" transform="translate(95, 70) rotate(354) scale(0.94)" />
+
+              <use href="#goldLeaf" transform="translate(116, 46) rotate(335) scale(1.02)" />
+              <use href="#goldLeaf" transform="translate(119, 48) rotate(12) scale(0.92)" />
+
+              <use href="#goldLeaf" transform="translate(144, 31) rotate(352) scale(0.98)" />
+              <use href="#goldLeaf" transform="translate(146, 34) rotate(24) scale(0.86)" />
+            </g>
+          </g>
+
+          <!-- B. TWO CRISP CONCENTRIC 3D METALLIC GOLD RINGS -->
+          <g filter="url(#crest3DShadow)">
+            <circle cx="180" cy="154" r="102" fill="none" stroke="url(#crestGoldBevel)" stroke-width="6.2" />
+            <circle cx="180" cy="154" r="104.2" fill="none" stroke="#faebc0" stroke-opacity="0.65" stroke-width="0.9" />
+            <circle cx="180" cy="154" r="92.5" fill="none" stroke="url(#crestGoldMain)" stroke-width="2.5" />
+          </g>
+
+          <!-- C. INTERLOCKED STAGGERED ROMAN SERIF 'MH' INSIDE DOUBLE RING -->
+          <g filter="url(#crest3DShadow)">
+            <path
+              d="M 118 100
+                 L 139 100
+                 L 164 159
+                 L 188 100
+                 L 209 100
+                 C 203 102, 200 105, 200 112
+                 L 200 150
+                 L 190 150
+                 L 190 118
+                 L 164 179
+                 L 161 179
+                 L 135 119
+                 L 135 182
+                 C 135 189, 138 192, 144 194
+                 L 118 194
+                 C 124 192, 127 189, 127 182
+                 L 127 112
+                 C 127 105, 124 102, 118 100 Z"
+              fill="url(#crestGoldBevel)"
+              stroke="#755213"
+              stroke-width="0.9"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 190 167
+                 L 200 167
+                 L 200 182
+                 C 200 189, 203 192, 209 194
+                 L 184 194
+                 C 188 192, 190 189, 190 182 Z"
+              fill="url(#crestGoldBevel)"
+              stroke="#755213"
+              stroke-width="0.9"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 173 141
+                 L 184 128
+                 L 184 154
+                 L 223 154
+                 L 223 123
+                 C 223 116, 220 113, 214 111
+                 L 242 111
+                 C 236 113, 233 116, 233 123
+                 L 233 194
+                 C 233 201, 236 204, 242 206
+                 L 214 206
+                 C 220 204, 223 201, 223 194
+                 L 223 162
+                 L 184 162
+                 L 184 207
+                 C 184 214, 187 217, 193 219
+                 L 165 219
+                 C 171 217, 174 214, 174 207
+                 L 174 141 Z"
+              fill="url(#crestGoldMain)"
+              stroke="#755213"
+              stroke-width="0.95"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 183 156 L 224 156"
+              fill="none"
+              stroke="#faebc0"
+              stroke-opacity="0.78"
+              stroke-width="1.1"
+            />
+          </g>
         </svg>
       </div>
 
@@ -1646,7 +1849,7 @@
         }
       }
 
-      /* ==================== 3. DELICATE SYNTHESIZED WEB AUDIO CHIME ==================== */
+      /* ==================== 3. AUSPICIOUS TEMPLE BELL & TANPURA SHIMMER CHIME ==================== */
       let isMuted = false;
       let audioCtx = null;
 
@@ -1662,9 +1865,10 @@
       function toggleSound() {
         isMuted = !isMuted;
         updateSoundToggleUI();
-        showToast(isMuted ? 'Sound muted' : 'Royal chime enabled');
+        showToast(isMuted ? 'Sound muted' : 'Soothing harp melody enabled');
       }
 
+      /* ==================== 3. SOOTHING & JOYFUL HARP & CELESTA MELODY (F MAJOR / RAAG BHUPALI) ==================== */
       function playRoyalChime() {
         if (isMuted) return;
         try {
@@ -1678,25 +1882,97 @@
           }
 
           const now = audioCtx.currentTime;
-          const notes = [587.33, 739.99, 880.0, 1108.73, 1318.51, 1760.0];
 
-          notes.forEach((freq, idx) => {
-            const osc = audioCtx.createOscillator();
-            const gain = audioCtx.createGain();
+          // Master warm low-pass and gentle gain staging so sound is silky and never shrill
+          const masterFilter = audioCtx.createBiquadFilter();
+          masterFilter.type = 'lowpass';
+          masterFilter.frequency.setValueAtTime(2400, now);
+          masterFilter.Q.setValueAtTime(0.7, now);
 
-            osc.type = idx % 2 === 0 ? 'sine' : 'triangle';
-            osc.frequency.setValueAtTime(freq, now + idx * 0.085);
+          const masterGain = audioCtx.createGain();
+          masterGain.gain.setValueAtTime(0.9, now);
 
-            const startTime = now + idx * 0.085;
-            gain.gain.setValueAtTime(0.0001, startTime);
-            gain.gain.exponentialRampToValueAtTime(0.065 / (1 + idx * 0.14), startTime + 0.03);
-            gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 1.45);
+          masterFilter.connect(masterGain);
+          masterGain.connect(audioCtx.destination);
 
-            osc.connect(gain);
-            gain.connect(audioCtx.destination);
+          // 1. Velvety F Major 9th Warm Pad Swell (F3, C4, E4, G4, A4)
+          const padNotes = [
+            { freq: 174.61, gain: 0.026 }, // F3
+            { freq: 261.63, gain: 0.020 }, // C4
+            { freq: 329.63, gain: 0.016 }, // E4
+            { freq: 392.00, gain: 0.015 }, // G4
+            { freq: 440.00, gain: 0.014 }  // A4
+          ];
 
-            osc.start(startTime);
-            osc.stop(startTime + 1.5);
+          padNotes.forEach(({ freq, gain }, i) => {
+            const oscA = audioCtx.createOscillator();
+            const oscB = audioCtx.createOscillator();
+            const env = audioCtx.createGain();
+
+            oscA.type = 'sine';
+            oscB.type = 'triangle';
+            // Subtle warm chorus detuning (+/- 1.5 cents) for lush stereo-like breadth
+            oscA.frequency.setValueAtTime(freq * 0.9991, now);
+            oscB.frequency.setValueAtTime(freq * 1.0009, now);
+
+            const start = now + i * 0.04;
+            env.gain.setValueAtTime(0.0001, start);
+            env.gain.linearRampToValueAtTime(gain, start + 0.65);
+            env.gain.exponentialRampToValueAtTime(0.0001, start + 3.8);
+
+            oscA.connect(env);
+            oscB.connect(env);
+            env.connect(masterFilter);
+
+            oscA.start(start);
+            oscB.start(start);
+            oscA.stop(start + 3.9);
+            oscB.stop(start + 3.9);
+          });
+
+          // 2. Joyful & Soothing Felt-Harp / Celesta Arpeggio (F Major / Raag Bhupali Pentatonic)
+          const melodyNotes = [
+            { freq: 349.23, delay: 0.04, gain: 0.055, decay: 2.3 }, // F4
+            { freq: 392.00, delay: 0.20, gain: 0.052, decay: 2.3 }, // G4
+            { freq: 440.00, delay: 0.36, gain: 0.054, decay: 2.4 }, // A4
+            { freq: 523.25, delay: 0.52, gain: 0.056, decay: 2.5 }, // C5
+            { freq: 587.33, delay: 0.68, gain: 0.052, decay: 2.5 }, // D5
+            { freq: 698.46, delay: 0.86, gain: 0.054, decay: 2.8 }, // F5
+            { freq: 880.00, delay: 1.08, gain: 0.045, decay: 3.1 }  // A5 (warm joyful resolve)
+          ];
+
+          melodyNotes.forEach(({ freq, delay, gain, decay }) => {
+            const t0 = now + delay;
+
+            // Fundamental warm sine body
+            const fundOsc = audioCtx.createOscillator();
+            const fundGain = audioCtx.createGain();
+            fundOsc.type = 'sine';
+            fundOsc.frequency.setValueAtTime(freq, t0);
+
+            fundGain.gain.setValueAtTime(0.0001, t0);
+            fundGain.gain.linearRampToValueAtTime(gain, t0 + 0.028);
+            fundGain.gain.exponentialRampToValueAtTime(0.0001, t0 + decay);
+
+            // Soft felt-harp second harmonic overtone (2x octave) that blooms and fades gently
+            const overtoneOsc = audioCtx.createOscillator();
+            const overtoneGain = audioCtx.createGain();
+            overtoneOsc.type = 'triangle';
+            overtoneOsc.frequency.setValueAtTime(freq * 2, t0);
+
+            overtoneGain.gain.setValueAtTime(0.0001, t0);
+            overtoneGain.gain.linearRampToValueAtTime(gain * 0.22, t0 + 0.018);
+            overtoneGain.gain.exponentialRampToValueAtTime(0.0001, t0 + decay * 0.45);
+
+            fundOsc.connect(fundGain);
+            overtoneOsc.connect(overtoneGain);
+            fundGain.connect(masterFilter);
+            overtoneGain.connect(masterFilter);
+
+            fundOsc.start(t0);
+            overtoneOsc.start(t0);
+            fundOsc.stop(t0 + decay + 0.05);
+            overtoneOsc.stop(t0 + decay * 0.5 + 0.05);
           });
         } catch (err) {
           // Gracefully ignore if browser restricts Web Audio
@@ -1763,7 +2039,6 @@
       function renderCanvas() {
         ctx.clearRect(0, 0, cw, ch);
 
-        // Warm Sunlit Golden Dust Motes
         for (let i = 0; i < motes.length; i++) {
           const m = motes[i];
           m.phase += 0.015;
@@ -1784,7 +2059,6 @@
           ctx.fill();
         }
 
-        // Golden & Crimson Burst Sparkles from Wax Seal
         for (let i = sparkles.length - 1; i >= 0; i--) {
           const s = sparkles[i];
           s.x += s.vx;
